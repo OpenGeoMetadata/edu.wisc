@@ -2,7 +2,7 @@
  "geoblacklight_version": "1.0",
  "dc_identifier_s": "f7b87adf-973e-4f46-869b-dbe0d775331e",
  "dc_title_s": "Lidar-Derived Classified LAS for Manitowoc County, WI 2023",
- "dc_description_s": "This data represents Lidar-derived classified LAS points for Manitowoc County, Wisconsin in 2023. Point classification uses semi-automated techniques on the point cloud to assign the feature type associated with each point. Lidar points can be classified into a number of categories including bare earth or ground, top of canopy, and water. The different classes are defined using numeric integer codes in the LAS files.",
+ "dc_description_s": "This data represents Lidar-derived classified LAS points for Manitowoc County, Wisconsin in 2023. Point classification uses semi-automated techniques on the point cloud to assign the feature type associated with each point. Lidar points can be classified into a variety of categories. The different classes are defined using numeric integer codes in the LAS files.",
  "dc_rights_s": "Public",
  "dct_provenance_s": "WisconsinView",
  "layer_id_s": "",

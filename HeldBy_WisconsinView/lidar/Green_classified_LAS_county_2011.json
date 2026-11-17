@@ -2,7 +2,7 @@
  "geoblacklight_version": "1.0",
  "dc_identifier_s": "67690fb4-7ec4-463b-98b3-c3a2676ac382",
  "dc_title_s": "LiDAR-Derived Classified LAS for Green County, WI 2011",
- "dc_description_s": "This data represents LiDAR-derived classified LAS points for Green County, Wisconsin in 2011. Point classification uses semi-automated techniques on the point cloud to assign the feature type associated with each point. LiDAR points can be classified into a number of categories including bare earth or ground, top of canopy, and water. The different classes are defined using numeric integer codes in the LAS files. This data is available in both LAS and SHP formats.",
+ "dc_description_s": "This data represents LiDAR-derived classified LAS points for Green County, Wisconsin in 2011. Point classification uses semi-automated techniques on the point cloud to assign the feature type associated with each point. LiDAR points can be classified into a variety of categories. The different classes are defined using numeric integer codes in the LAS files. This data is available in both LAS and SHP formats.",
  "dc_rights_s": "Public",
  "dct_provenance_s": "WisconsinView",
  "layer_id_s": "",

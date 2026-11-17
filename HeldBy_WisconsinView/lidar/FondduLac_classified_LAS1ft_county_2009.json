@@ -2,7 +2,7 @@
  "geoblacklight_version": "1.0",
  "dc_identifier_s": "54d23922-741a-429f-ae46-a49d631ae467",
  "dc_title_s": "LiDAR-Derived Classified LAS (1-foot) for the City of Fond du Lac, WI 2009",
- "dc_description_s": "This data represents LiDAR-derived classified LAS points for the City of Fond du Lac in Fond du Lac County, Wisconsin in 2009. Point classification uses semi-automated techniques on the point cloud to assign the feature type associated with each point. LiDAR points can be classified into a number of categories including bare earth or ground, top of canopy, and water. The different classes are defined using numeric integer codes in the LAS files. This data is available in LAS, SHP, and DWG formats.",
+ "dc_description_s": "This data represents LiDAR-derived classified LAS points for the City of Fond du Lac in Fond du Lac County, Wisconsin in 2009. Point classification uses semi-automated techniques on the point cloud to assign the feature type associated with each point. LiDAR points can be classified into a variety of categories. The different classes are defined using numeric integer codes in the LAS files. This data is available in LAS, SHP, and DWG formats.",
  "dc_rights_s": "Public",
  "dct_provenance_s": "WisconsinView",
  "layer_id_s": "",

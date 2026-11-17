@@ -2,7 +2,7 @@
 	"geoblacklight_version": "1.0",
 	"dc_identifier_s": "96a5d161-fc88-4d90-83ff-3db81ba6b871",
 	"dc_title_s": "LiDAR-Derived Classified LAS for Rusk County, WI 2020",
-	"dc_description_s": "This data represents LiDAR-derived classified LAS points for Rusk County, Wisconsin in 2020. Point classification uses semi-automated techniques on the point cloud to assign the feature type associated with each point. LiDAR points can be classified into a number of categories including bare earth or ground, top of canopy, and water. The different classes are defined using numeric integer codes in the LAS files.",
+	"dc_description_s": "This data represents LiDAR-derived classified LAS points for Rusk County, Wisconsin in 2020. Point classification uses semi-automated techniques on the point cloud to assign the feature type associated with each point. LiDAR points can be classified into a variety of categories. The different classes are defined using numeric integer codes in the LAS files.",
 	"dc_rights_s": "Public",
 	"dct_provenance_s": "WisconsinView",
 	"layer_id_s": "",

@@ -2,7 +2,7 @@
  "geoblacklight_version": "1.0",
  "dc_identifier_s": "25f5ab26-0c82-4106-a5c4-e1dbc485be2f",
  "dc_title_s": "LiDAR-Derived Classified LAS for Iron County, WI 2015",
- "dc_description_s": "This data represents LiDAR-derived classified LAS points for Iron County, Wisconsin in 2015. Point classification uses semi-automated techniques on the point cloud to assign the feature type associated with each point. LiDAR points can be classified into a number of categories including bare earth or ground, top of canopy, and water. The different classes are defined using numeric integer codes in the LAS files.",
+ "dc_description_s": "This data represents LiDAR-derived classified LAS points for Iron County, Wisconsin in 2015. Point classification uses semi-automated techniques on the point cloud to assign the feature type associated with each point. LiDAR points can be classified into a variety of categories. The different classes are defined using numeric integer codes in the LAS files.",
  "dc_rights_s": "Public",
  "dct_provenance_s": "WisconsinView",
  "layer_id_s": "",

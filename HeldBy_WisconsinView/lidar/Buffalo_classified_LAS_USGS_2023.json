@@ -2,7 +2,7 @@
  "geoblacklight_version": "1.0",
  "dc_identifier_s": "aeaa5f1f-932b-4577-9393-fc40d705b746",
  "dc_title_s": "Lidar-Derived Classified LAS for Buffalo County, WI 2023",
- "dc_description_s": "This data represents Lidar-derived classified LAS points for Buffalo County, Wisconsin in 2023. Point classification uses semi-automated techniques on the point cloud to assign the feature type associated with each point. Lidar points can be classified into a number of categories including bare earth or ground, top of canopy, and water. The different classes are defined using numeric integer codes in the LAS files.",
+ "dc_description_s": "This data represents Lidar-derived classified LAS points for Buffalo County, Wisconsin in 2023. Point classification uses semi-automated techniques on the point cloud to assign the feature type associated with each point. Lidar points can be classified into a variety of categories. The different classes are defined using numeric integer codes in the LAS files.",
  "dc_rights_s": "Public",
  "dct_provenance_s": "WisconsinView",
  "layer_id_s": "",

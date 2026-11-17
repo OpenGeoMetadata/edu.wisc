@@ -2,7 +2,7 @@
  "geoblacklight_version": "1.0",
  "dc_identifier_s": "0faa2b00-4e3b-4224-9adb-66bc554d5e52",
  "dc_title_s": "LiDAR-Derived Clasified LAS for Wood County, WI 2022",
- "dc_description_s": "This data represents a LiDAR-derived classified LAS points for Wood County, Wisconsin in 2022. Point classification uses semi-automated techniques on the point cloud to assign the feature type associated with each point. LiDAR points can be classified into a number of categories including bare earth or ground, top of canopy, and water. The different classes are defined using numeric integer codes in the LAS files.",
+ "dc_description_s": "This data represents a LiDAR-derived classified LAS points for Wood County, Wisconsin in 2022. Point classification uses semi-automated techniques on the point cloud to assign the feature type associated with each point. LiDAR points can be classified into a variety of categories. The different classes are defined using numeric integer codes in the LAS files.",
  "dc_rights_s": "Public",
  "dct_provenance_s": "WisconsinView",
  "layer_id_s": "",

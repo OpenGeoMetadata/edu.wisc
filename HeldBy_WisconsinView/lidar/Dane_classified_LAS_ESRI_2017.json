@@ -2,7 +2,7 @@
  "geoblacklight_version": "1.0",
  "dc_identifier_s": "6497acd8-e19a-4482-948f-3312ae16b634",
  "dc_title_s": "LiDAR-Derived Classified LAS (ESRI) for Dane County, WI 2017",
- "dc_description_s": "This data represents LiDAR-derived classified LAS (ESRI format) points for Dane County, Wisconsin in 2017. Point classification uses semi-automated techniques on the point cloud to assign the feature type associated with each point. LiDAR points can be classified into a number of categories including bare earth or ground, top of canopy, and water. The different classes are defined using numeric integer codes in the LAS files.",
+ "dc_description_s": "This data represents LiDAR-derived classified LAS (ESRI format) points for Dane County, Wisconsin in 2017. Point classification uses semi-automated techniques on the point cloud to assign the feature type associated with each point. LiDAR points can be classified into a variety of categories. The different classes are defined using numeric integer codes in the LAS files.",
  "dc_rights_s": "Public",
  "dct_provenance_s": "WisconsinView",
  "layer_id_s": "",

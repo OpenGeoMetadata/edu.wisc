@@ -2,7 +2,7 @@
  "geoblacklight_version": "1.0",
  "dc_identifier_s": "3876cfee-79f4-40a7-86eb-dd7074567942",
   "dc_title_s": "LiDAR-Derived Classified LAS (ESRI) for Taylor County, WI 2016",
- "dc_description_s": "This data represents LiDAR-derived classified LAS points (ESRI format) for Taylor County, Wisconsin in 2016. Point classification uses semi-automated techniques on the point cloud to assign the feature type associated with each point. LiDAR points can be classified into a number of categories including bare earth or ground, top of canopy, and water. The different classes are defined using numeric integer codes in the LAS files.",
+ "dc_description_s": "This data represents LiDAR-derived classified LAS points (ESRI format) for Taylor County, Wisconsin in 2016. Point classification uses semi-automated techniques on the point cloud to assign the feature type associated with each point. LiDAR points can be classified into a variety of categories. The different classes are defined using numeric integer codes in the LAS files.",
  "dc_rights_s": "Public",
  "dct_provenance_s": "WisconsinView",
  "layer_id_s": "",

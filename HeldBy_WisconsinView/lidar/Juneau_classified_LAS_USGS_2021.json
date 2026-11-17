@@ -2,7 +2,7 @@
  "geoblacklight_version": "1.0",
  "dc_identifier_s": "f30ca997-4b49-4734-99a5-9c6cca6b78d0",
  "dc_title_s": "LiDAR-Derived Classified LAS for Juneau County, WI 2021",
- "dc_description_s": "This data represents LiDAR-derived classified LAS points for Juneau County, Wisconsin in 2021. Point classification uses semi-automated techniques on the point cloud to assign the feature type associated with each point. LiDAR points can be classified into a number of categories including bare earth or ground, top of canopy, and water. The different classes are defined using numeric integer codes in the LAS files.",
+ "dc_description_s": "This data represents LiDAR-derived classified LAS points for Juneau County, Wisconsin in 2021. Point classification uses semi-automated techniques on the point cloud to assign the feature type associated with each point. LiDAR points can be classified into a variety of categories. The different classes are defined using numeric integer codes in the LAS files.",
  "dc_rights_s": "Public",
  "dct_provenance_s": "WisconsinView",
  "layer_id_s": "",

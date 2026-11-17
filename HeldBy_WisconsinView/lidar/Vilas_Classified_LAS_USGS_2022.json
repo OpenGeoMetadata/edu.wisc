@@ -2,7 +2,7 @@
 "geoblacklight_version": "1.0",
 "dc_identifier_s": "74023a45-4d43-4bbc-b25a-aa7b8ad97042",
 "dc_title_s": "LiDAR-Derived Classified LAS for Vilas County, WI 2022",
-"dc_description_s": "This data represents a LiDAR-derived classified LAS points for Vilas County, Wisconsin in 2022. Point classification uses semi-automated techniques on the point cloud to assign the feature type associated with each point. LiDAR points can be classified into a number of categories including bare earth or ground, top of canopy, and water. The different classes are defined using numeric integer codes in the LAS files.",
+"dc_description_s": "This data represents a LiDAR-derived classified LAS points for Vilas County, Wisconsin in 2022. Point classification uses semi-automated techniques on the point cloud to assign the feature type associated with each point. LiDAR points can be classified into a variety of categories. The different classes are defined using numeric integer codes in the LAS files.",
 "dc_rights_s": "Public",
 "dct_provenance_s": "WisconsinView",
 "layer_id_s": "",

@@ -2,7 +2,7 @@
  "geoblacklight_version": "1.0",
  "dc_identifier_s": "c157b273-4eb3-4d2a-aa4a-d7894376d1a5",
  "dc_title_s": "LiDAR-Derived Classified LAS for Jefferson County, WI 2019",
- "dc_description_s": "This data represents LiDAR-derived classified LAS points for Jefferson County, Wisconsin in 2019. Point classification uses semi-automated techniques on the point cloud to assign the feature type associated with each point. LiDAR points can be classified into a number of categories including bare earth or ground, top of canopy, and water. The different classes are defined using numeric integer codes in the LAS files.",
+ "dc_description_s": "This data represents LiDAR-derived classified LAS points for Jefferson County, Wisconsin in 2019. Point classification uses semi-automated techniques on the point cloud to assign the feature type associated with each point. LiDAR points can be classified into a variety of categories. The different classes are defined using numeric integer codes in the LAS files.",
  "dc_rights_s": "Public",
  "dct_provenance_s": "WisconsinView",
  "layer_id_s": "",

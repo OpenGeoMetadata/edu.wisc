@@ -2,7 +2,7 @@
  "geoblacklight_version": "1.0",
  "dc_identifier_s": "1c2bbb2c-eaaa-45c7-bcfe-3534f7e5d058",
  "dc_title_s": "LiDAR-Derived Classified LAS for Monroe County, WI 2019",
- "dc_description_s": "This data represents LiDAR-derived classified LAS points for Monroe County, Wisconsin in 2019. Point classification uses semi-automated techniques on the point cloud to assign the feature type associated with each point. LiDAR points can be classified into a number of categories including bare earth or ground, top of canopy, and water. The different classes are defined using numeric integer codes in the LAS files.",
+ "dc_description_s": "This data represents LiDAR-derived classified LAS points for Monroe County, Wisconsin in 2019. Point classification uses semi-automated techniques on the point cloud to assign the feature type associated with each point. LiDAR points can be classified into a variety of categories. The different classes are defined using numeric integer codes in the LAS files.",
  "dc_rights_s": "Public",
  "dct_provenance_s": "WisconsinView",
  "layer_id_s": "",

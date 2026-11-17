@@ -2,7 +2,7 @@
  "geoblacklight_version": "1.0",
  "dc_identifier_s": "b6968c4b-3222-46a2-87ba-380adcd6a3d6",
  "dc_title_s": "LiDAR-Derived Classified LAS for St. Louis River Area of Concern (Douglas County), WI 2015",
- "dc_description_s": "This data represents LiDAR-derived classified LAS points for the St. Louis River Area of Concern in Douglas County, Wisconsin in 2015. Point classification uses semi-automated techniques on the point cloud to assign the feature type associated with each point. LiDAR points can be classified into a number of categories including bare earth or ground, top of canopy, and water. The different classes are defined using numeric integer codes in the LAS files.",
+ "dc_description_s": "This data represents LiDAR-derived classified LAS points for the St. Louis River Area of Concern in Douglas County, Wisconsin in 2015. Point classification uses semi-automated techniques on the point cloud to assign the feature type associated with each point. LiDAR points can be classified into a variety of categories. The different classes are defined using numeric integer codes in the LAS files.",
  "dc_rights_s": "Public",
  "dct_provenance_s": "WisconsinView",
  "layer_id_s": "",
